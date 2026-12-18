@@ -50,6 +50,7 @@
       <p>Open-source Android vault app to hide photos, videos, audio, notes &amp; documents securely with <b>AES-256-GCM encryption</b> behind a working calculator.</p>
     </td>
     <td width="50%" valign="top">
+      <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/Calculator-Hide-Files/master/app/src/main/ic_launcher-playstore.png" alt="Calculator Pro" />
       <h4><a href="https://github.com/Binondi/CalculatorVaultPro">Calculator Pro</a></h4>
       <p>
         <img src="https://img.shields.io/github/v/release/Binondi/CalculatorVaultPro?style=flat-square&color=16a34a" alt="Release" />
