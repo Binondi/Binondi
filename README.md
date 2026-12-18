@@ -1,98 +1,108 @@
-![Banner](assets/images/banner.jpg)
+<div align="center">
+  <img src="assets/images/terminal-header.svg" alt="Binondi Borthakur — Terminal Profile" />
+</div>
 
 <div align="center">
-
-# Hey, I'm Binondi Borthakur 👋
-
-**Android Developer • Kotlin, Java, XML • Privacy & Utility Apps**
-
-[![GitHub followers](https://img.shields.io/github/followers/Binondi?label=Followers&style=for-the-badge&logo=github&color=181717)](https://github.com/Binondi?tab=followers)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_b_borthakur)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:borthakurbinondi@gmail.com)
-
+  <br />
+  <a href="https://github.com/Binondi?tab=followers">
+    <img src="https://img.shields.io/github/followers/Binondi?label=Followers&style=for-the-badge&logo=github&color=0d1117&labelColor=161b22" alt="GitHub followers" />
+  </a>
+  <a href="https://www.instagram.com/_b_borthakur">
+    <img src="https://img.shields.io/badge/Instagram-@__b__borthakur-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161b22" alt="Instagram" />
+  </a>
+  <a href="mailto:borthakurbinondi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-borthakurbinondi%40gmail.com-3fb950?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22" alt="Email" />
+  </a>
 </div>
 
 ---
 
-## About Me
+## `$ cat about.json`
 
 <img align="right" width="120" src="https://avatars.githubusercontent.com/Binondi" alt="Binondi Borthakur" />
 
-- 📱 **Android Developer** from **India**, focused on clean architecture and real-world mobile apps
-- 🔐 Passionate about **privacy-first & offline-first** apps (AES-256-GCM encryption, zero-permission security, local OCR)
-- 🛠️ Experienced with **Kotlin, Java, XML, Firebase, RoomDB**, and currently diving deeper into **Jetpack Compose**
-- 📫 Reach me at **borthakurbinondi@gmail.com**
+```json
+{
+  "name": "Binondi Borthakur",
+  "role": "Android Developer",
+  "location": "India",
+  "focus": ["Clean Architecture", "Privacy-First Apps", "Offline-First Tools"],
+  "languages": ["Kotlin", "Java", "XML"],
+  "currently_learning": "Jetpack Compose",
+  "contact": "borthakurbinondi@gmail.com"
+}
+```
 
 ---
 
-## Tech Stack
+## `$ ls ./tech-stack`
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,firebase,sqlite,gradle,git,github,html,js" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,firebase,sqlite,gradle,git,github,html,js&theme=dark" alt="Tech Stack" />
 </div>
 
 ---
 
-## Main Android Projects
+## `$ ls -la ./android-projects`
 
-### 🔐 Privacy & Security Vaults
+### 🔐 `~/projects/privacy-vaults`
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/Calculator-Hide-Files/master/app/src/main/ic_launcher-playstore.png" alt="Calculator Hide Files" />
-      <h4><a href="https://github.com/Binondi/Calculator-Hide-Files">Calculator Hide Files</a></h4>
+      <h4><a href="https://github.com/Binondi/Calculator-Hide-Files"><code>Calculator-Hide-Files</code></a></h4>
       <p>
-        <img src="https://img.shields.io/github/stars/Binondi/Calculator-Hide-Files?style=flat-square&color=f59e0b" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Binondi/Calculator-Hide-Files?style=flat-square&color=f59e0b&labelColor=161b22" alt="Stars" />
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Material_You-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
       </p>
-      <p>Open-source Android vault app to hide photos, videos, audio, notes &amp; documents securely with <b>AES-256-GCM encryption</b> behind a working calculator.</p>
+      <p>Open-source Android vault app to hide photos, videos, audio, notes &amp; documents securely with <kbd>AES-256-GCM</kbd> encryption behind a working calculator.</p>
     </td>
     <td width="50%" valign="top">
       <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/Calculator-Hide-Files/master/app/src/main/ic_launcher-playstore.png" alt="Calculator Pro" />
-      <h4><a href="https://github.com/Binondi/CalculatorVaultPro">Calculator Pro</a></h4>
+      <h4><a href="https://github.com/Binondi/CalculatorVaultPro"><code>CalculatorVaultPro</code></a></h4>
       <p>
-        <img src="https://img.shields.io/github/v/release/Binondi/CalculatorVaultPro?style=flat-square&color=16a34a" alt="Release" />
+        <img src="https://img.shields.io/github/v/release/Binondi/CalculatorVaultPro?style=flat-square&color=16a34a&labelColor=161b22" alt="Release" />
         <img src="https://img.shields.io/badge/100%25_Offline-0ea5e9?style=flat-square" alt="Offline" />
-        <img src="https://img.shields.io/badge/Zero_Internet-181717?style=flat-square" alt="Zero Internet" />
+        <img src="https://img.shields.io/badge/Zero_Internet-0d1117?style=flat-square" alt="Zero Internet" />
       </p>
-      <p>Pro edition of Calculator Hide Files with 4 working app disguises (Notes, Weather, Calendar, Unit Converter), decoy vault PIN, per-folder lock, intruder selfie &amp; encrypted <code>.vaultbackup</code>.</p>
+      <p>Pro edition with 4 working app disguises, decoy vault PIN, per-folder lock, intruder selfie &amp; encrypted <code>.vaultbackup</code>.</p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/CalenVault/master/app/src/main/ic_launcher-playstore.png" alt="CalenVault" />
-      <h4><a href="https://github.com/Binondi/CalenVault">CalenVault</a></h4>
+      <h4><a href="https://github.com/Binondi/CalenVault"><code>CalenVault</code></a></h4>
       <p>
-        <img src="https://img.shields.io/github/stars/Binondi/CalenVault?style=flat-square&color=f59e0b" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Binondi/CalenVault?style=flat-square&color=f59e0b&labelColor=161b22" alt="Stars" />
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Privacy_Vault-6366f1?style=flat-square" alt="Privacy Vault" />
       </p>
-      <p>A privacy-focused Android Calendar Vault app that disguises a private file vault as a fully functional calendar interface.</p>
+      <p>Privacy-focused Android Calendar Vault app that disguises a private file vault as a fully functional calendar interface.</p>
     </td>
   </tr>
 </table>
 
-### ⚡ Productivity, Utilities & Community Apps
+### ⚡ `~/projects/productivity-and-utilities`
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/PDF-616/main/app/src/main/ic_launcher-playstore.png" alt="PDF-616" />
-      <h4><a href="https://github.com/Binondi/PDF-616">PDF-616</a></h4>
+      <h4><a href="https://github.com/Binondi/PDF-616"><code>PDF-616</code></a></h4>
       <p>
-        <img src="https://img.shields.io/github/stars/Binondi/PDF-616?style=flat-square&color=f59e0b" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Binondi/PDF-616?style=flat-square&color=f59e0b&labelColor=161b22" alt="Stars" />
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/OpenCV_%2B_OCR-0ea5e9?style=flat-square" alt="OpenCV + OCR" />
       </p>
-      <p>Open-source offline-first document scanner turning your phone camera into a PDF tool with auto edge detection, perspective correction, Tesseract OCR &amp; multi-page PDF export.</p>
+      <p>Open-source offline-first document scanner turning your phone camera into a PDF tool with auto edge detection, perspective correction, <kbd>Tesseract OCR</kbd> &amp; multi-page PDF export.</p>
     </td>
     <td width="50%" valign="top">
       <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/UltraFocus/master/app/src/main/ic_launcher-playstore.png" alt="UltraFocus" />
-      <h4><a href="https://github.com/Binondi/UltraFocus">UltraFocus</a></h4>
+      <h4><a href="https://github.com/Binondi/UltraFocus"><code>UltraFocus</code></a></h4>
       <p>
-        <img src="https://img.shields.io/github/stars/Binondi/UltraFocus?style=flat-square&color=f59e0b" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Binondi/UltraFocus?style=flat-square&color=f59e0b&labelColor=161b22" alt="Stars" />
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Productivity-10b981?style=flat-square" alt="Productivity" />
       </p>
@@ -102,9 +112,9 @@
   <tr>
     <td colspan="2" valign="top">
       <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/Quizy-Bharat/master/app/src/main/ic_launcher-playstore.png" alt="Quizy Bharat" />
-      <h4><a href="https://github.com/Binondi/Quizy-Bharat">Quizy Bharat</a></h4>
+      <h4><a href="https://github.com/Binondi/Quizy-Bharat"><code>Quizy-Bharat</code></a></h4>
       <p>
-        <img src="https://img.shields.io/github/stars/Binondi/Quizy-Bharat?style=flat-square&color=f59e0b" alt="Stars" />
+        <img src="https://img.shields.io/github/stars/Binondi/Quizy-Bharat?style=flat-square&color=f59e0b&labelColor=161b22" alt="Stars" />
         <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
         <img src="https://img.shields.io/badge/Quiz_App-8b5cf6?style=flat-square" alt="Quiz App" />
       </p>
@@ -114,18 +124,18 @@
 </table>
 
 <details>
-<summary><b>More Public Repositories &amp; Web Companions</b></summary>
+<summary><code>$ ls ./more-public-repos</code></summary>
 
-- **[Sketch-Materials-Website](https://github.com/Binondi/Sketch-Materials-Website)** — Source code for the Sketch Materials companion website (HTML)
-- **[Quizy-Bharat-Downloading-Page](https://github.com/Binondi/Quizy-Bharat-Downloading-Page)** — Download landing page for Quizy Bharat (HTML)
-- **[GST-Invoice-Generator](https://github.com/Binondi/GST-Invoice-Generator)** — Web-based GST invoice generator (HTML)
+- **[Sketch-Materials-Website](https://github.com/Binondi/Sketch-Materials-Website)** — Source code for the Sketch Materials companion website (`HTML`)
+- **[Quizy-Bharat-Downloading-Page](https://github.com/Binondi/Quizy-Bharat-Downloading-Page)** — Download landing page for Quizy Bharat (`HTML`)
+- **[GST-Invoice-Generator](https://github.com/Binondi/GST-Invoice-Generator)** — Web-based GST invoice generator (`HTML`)
 - **[Adlinkfly-modified-by-urlpx](https://github.com/Binondi/Adlinkfly-modified-by-urlpx)** — Customized Adlinkfly project
 
 </details>
 
 ---
 
-## Contribution Activity
+## `$ git log --graph --contrib`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
@@ -141,7 +151,10 @@
 
 ---
 
-## Connect
+## `$ ./connect.sh`
 
-- 📸 **Instagram:** [@_b_borthakur](https://www.instagram.com/_b_borthakur)
-- 📧 **Email:** [borthakurbinondi@gmail.com](mailto:borthakurbinondi@gmail.com)
+```bash
+# Feel free to reach out for Android collaborations or project discussions
+$ open https://www.instagram.com/_b_borthakur
+$ mailto borthakurbinondi@gmail.com
+```
