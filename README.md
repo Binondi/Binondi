@@ -45,7 +45,7 @@
 
 ## `$ ls -la ./android-projects`
 
-### 🔐 `~/projects/privacy-vaults`
+### 🔐 <code>~/projects/privacy-vaults</code>
 
 <table>
   <tr>
@@ -57,7 +57,7 @@
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Material_You-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
       </p>
-      <p>Open-source Android vault app to hide photos, videos, audio, notes &amp; documents securely with <kbd>AES-256-GCM</kbd> encryption behind a working calculator.</p>
+      <p><code>Open-source Android vault app</code> to hide photos, videos, audio, notes &amp; documents securely with <kbd>AES-256-GCM</kbd> encryption behind a working calculator.</p>
     </td>
     <td width="50%" valign="top">
       <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/Calculator-Hide-Files/master/app/src/main/ic_launcher-playstore.png" alt="Calculator Pro" />
@@ -67,7 +67,7 @@
         <img src="https://img.shields.io/badge/100%25_Offline-0ea5e9?style=flat-square" alt="Offline" />
         <img src="https://img.shields.io/badge/Zero_Internet-0d1117?style=flat-square" alt="Zero Internet" />
       </p>
-      <p>Pro edition with 4 working app disguises, decoy vault PIN, per-folder lock, intruder selfie &amp; encrypted <code>.vaultbackup</code>.</p>
+      <p><code>Pro edition</code> with 4 working app disguises, decoy vault PIN, per-folder lock, intruder selfie &amp; encrypted <code>.vaultbackup</code>.</p>
     </td>
   </tr>
   <tr>
@@ -79,12 +79,12 @@
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Privacy_Vault-6366f1?style=flat-square" alt="Privacy Vault" />
       </p>
-      <p>Privacy-focused Android Calendar Vault app that disguises a private file vault as a fully functional calendar interface.</p>
+      <p><code>Privacy-focused Calendar Vault</code> that disguises a private file vault as a fully functional calendar interface.</p>
     </td>
   </tr>
 </table>
 
-### ⚡ `~/projects/productivity-and-utilities`
+### ⚡ <code>~/projects/productivity-and-utilities</code>
 
 <table>
   <tr>
@@ -96,7 +96,7 @@
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/OpenCV_%2B_OCR-0ea5e9?style=flat-square" alt="OpenCV + OCR" />
       </p>
-      <p>Open-source offline-first document scanner turning your phone camera into a PDF tool with auto edge detection, perspective correction, <kbd>Tesseract OCR</kbd> &amp; multi-page PDF export.</p>
+      <p><code>Offline-first document scanner</code> turning your phone camera into a PDF tool with auto edge detection, perspective correction, <kbd>Tesseract OCR</kbd> &amp; multi-page PDF export.</p>
     </td>
     <td width="50%" valign="top">
       <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/UltraFocus/master/app/src/main/ic_launcher-playstore.png" alt="UltraFocus" />
@@ -106,7 +106,7 @@
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Productivity-10b981?style=flat-square" alt="Productivity" />
       </p>
-      <p>Lightweight open-source Android app that helps you stay focused by blocking distracting apps for a selected duration.</p>
+      <p><code>Lightweight focus blocker</code> that helps you stay productive by blocking distracting apps for a selected duration.</p>
     </td>
   </tr>
   <tr>
@@ -118,7 +118,7 @@
         <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
         <img src="https://img.shields.io/badge/Quiz_App-8b5cf6?style=flat-square" alt="Quiz App" />
       </p>
-      <p>Interactive quiz-based learning Android application allowing users to play and upload quizzes.</p>
+      <p><code>Interactive quiz &amp; learning app</code> allowing users to play and upload quizzes.</p>
     </td>
   </tr>
 </table>
