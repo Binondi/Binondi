@@ -16,9 +16,9 @@
 
 ## About Me
 
-<img align="right" width="120" src="https://i.ibb.co/vxRmzSZk/1000266017.jpg" alt="Binondi Borthakur" />
+<img align="right" width="120" src="https://avatars.githubusercontent.com/Binondi" alt="Binondi Borthakur" />
 
-- 📱 **Android & Sketchware Developer** from **India**, focused on clean architecture and real-world mobile apps
+- 📱 **Android Developer** from **India**, focused on clean architecture and real-world mobile apps
 - 🔐 Passionate about **privacy-first & offline-first** apps (AES-256-GCM encryption, zero-permission security, local OCR)
 - 🛠️ Experienced with **Kotlin, Java, XML, Firebase, RoomDB**, and currently diving deeper into **Jetpack Compose**
 - 📫 Reach me at **borthakurbinondi@gmail.com**
