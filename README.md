@@ -100,16 +100,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Binondi/Sketch-Materials">Sketch Materials</a></h4>
-      <p>
-        <img src="https://img.shields.io/github/stars/Binondi/Sketch-Materials?style=flat-square&color=f59e0b" alt="Stars" />
-        <img src="https://img.shields.io/badge/Sketchware-FF6F00?style=flat-square" alt="Sketchware" />
-        <img src="https://img.shields.io/badge/Java_%26_Kotlin-ED8B00?style=flat-square" alt="Java & Kotlin" />
-      </p>
-      <p>Companion app for Sketchware developers providing Java &amp; Kotlin code snippets, custom blocks, local libraries, Lottie animations, and tutorials.</p>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <img align="right" width="56" src="https://raw.githubusercontent.com/Binondi/Quizy-Bharat/master/app/src/main/ic_launcher-playstore.png" alt="Quizy Bharat" />
       <h4><a href="https://github.com/Binondi/Quizy-Bharat">Quizy Bharat</a></h4>
       <p>
@@ -118,16 +109,6 @@
         <img src="https://img.shields.io/badge/Quiz_App-8b5cf6?style=flat-square" alt="Quiz App" />
       </p>
       <p>Interactive quiz-based learning Android application allowing users to play and upload quizzes.</p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4><a href="https://github.com/Binondi/Notes-Plus">Notes Plus</a></h4>
-      <p>
-        <img src="https://img.shields.io/github/stars/Binondi/Notes-Plus?style=flat-square&color=f59e0b" alt="Stars" />
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-      </p>
-      <p>Clean, lightweight Android note-taking application built with Kotlin.</p>
     </td>
   </tr>
 </table>
