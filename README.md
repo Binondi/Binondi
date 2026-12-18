@@ -7,8 +7,7 @@
 **Android Developer • Kotlin, Java, XML • Privacy & Utility Apps**
 
 [![GitHub followers](https://img.shields.io/github/followers/Binondi?label=Followers&style=for-the-badge&logo=github&color=181717)](https://github.com/Binondi?tab=followers)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@binondi_borthakur)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thecodebotog)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_b_borthakur)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:borthakurbinondi@gmail.com)
 
 </div>
@@ -22,7 +21,6 @@
 - 📱 **Android & Sketchware Developer** from **India**, focused on clean architecture and real-world mobile apps
 - 🔐 Passionate about **privacy-first & offline-first** apps (AES-256-GCM encryption, zero-permission security, local OCR)
 - 🛠️ Experienced with **Kotlin, Java, XML, Firebase, RoomDB**, and currently diving deeper into **Jetpack Compose**
-- 🎬 Content creator on [YouTube](https://www.youtube.com/@binondi_borthakur) exploring character psychology, movies, and storytelling
 - 📫 Reach me at **borthakurbinondi@gmail.com**
 
 ---
@@ -161,8 +159,7 @@
 
 ---
 
-## Content & Connect
+## Connect
 
-- 🎥 **YouTube:** [Binondi Borthakur](https://www.youtube.com/@binondi_borthakur) — Video essays analyzing characters, movies, decision-making, and storytelling
-- 📸 **Instagram:** [@thecodebotog](https://www.instagram.com/thecodebotog)
+- 📸 **Instagram:** [@_b_borthakur](https://www.instagram.com/_b_borthakur)
 - 📧 **Email:** [borthakurbinondi@gmail.com](mailto:borthakurbinondi@gmail.com)
