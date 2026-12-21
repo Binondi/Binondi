@@ -2,7 +2,7 @@ name: 3D Contrib
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "30 0 * * *"
     # https://docs.github.com/zh/actions/using-workflows/events-that-trigger-workflows#schedule
   workflow_dispatch:
 
@@ -24,4 +24,5 @@ jobs:
           git config user.email github-actions@github.com
           git add -A .
           git diff --cached --quiet || git commit -m "generated"
+          git pull --rebase
           git push
