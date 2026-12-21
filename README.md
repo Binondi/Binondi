@@ -5,13 +5,13 @@
 <div align="center">
   <br />
   <a href="https://github.com/Binondi?tab=followers">
-    <img src="https://img.shields.io/github/followers/Binondi?label=Followers&style=for-the-badge&logo=github&color=0d1117&labelColor=161b22" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/Binondi?label=Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=0b0b0b&color=262626" alt="GitHub followers" />
   </a>
   <a href="https://www.instagram.com/_b_borthakur">
-    <img src="https://img.shields.io/badge/Instagram-@__b__borthakur-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161b22" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-@__b__borthakur-262626?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0b0b0b" alt="Instagram" />
   </a>
   <a href="mailto:borthakurbinondi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-borthakurbinondi%40gmail.com-3fb950?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-borthakurbinondi%40gmail.com-262626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0b0b" alt="Email" />
   </a>
 </div>
 
